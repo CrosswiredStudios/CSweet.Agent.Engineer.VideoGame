@@ -327,7 +327,7 @@ public sealed class DevelopmentWorkflowTests
     {
         await using var shell = new BoundedWorkspaceShell(new Executor(), TimeSpan.FromMinutes(1));
         shell.AfterCommand = workflow.ObserveCommandAsync;
-        var harness = client.AsHarnessAgent(workflow.Configure(GameEngineerHarness.CreateOptions("Adrian", root, shell, null)));
+        var harness = workflow.CreateHarness(client, GameEngineerHarness.CreateOptions("Adrian", root, shell, null));
         await GameEngineerHarness.RunImplementationAsync(harness, await harness.CreateSessionAsync(), "Implement accepted bootstrap", root,
             default, checkpoint, shell: shell, workflow: workflow);
     }
