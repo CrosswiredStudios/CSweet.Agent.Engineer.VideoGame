@@ -1,14 +1,15 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <OutputType>Exe</OutputType>
-    <Version>4.7.20</Version>
+    <Version>4.7.21</Version>
     <PackageReadmeFile>README.md</PackageReadmeFile>
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="CSweet.Agent.SDK" Version="5.52.1" Condition="'$(UseLocalCSweetAgentSdk)' != 'true'" />
     <ProjectReference Include="..\..\..\CSweet.Agent.Sdk\src\CSweet.Agent.SDK\CSweet.Agent.SDK.csproj" Condition="'$(UseLocalCSweetAgentSdk)' == 'true'" />
     <PackageReference Include="CSweet.Memory.Broker" Version="0.5.0" />
-    <PackageReference Include="CSweet.WorkManagement.Contracts" Version="5.13.0" />
+    <PackageReference Include="CSweet.WorkManagement.Contracts" Version="5.13.0" Condition="'$(UseLocalCSweetWorkManagementContracts)' != 'true'" />
+    <ProjectReference Include="$(CSweetWorkManagementContractsRepositoryRoot)\src\CSweet.WorkManagement.Contracts\CSweet.WorkManagement.Contracts.csproj" Condition="'$(UseLocalCSweetWorkManagementContracts)' == 'true'" />
     <PackageReference Include="Microsoft.Agents.AI.Harness" Version="1.28.0" />
     <PackageReference Include="Microsoft.Agents.AI.Tools.Shell" Version="1.28.0-preview.261106.1" />
   </ItemGroup>
