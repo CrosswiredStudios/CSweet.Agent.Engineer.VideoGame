@@ -10,7 +10,7 @@
     <PackageReference Include="CSweet.Memory.Broker" Version="0.5.0" />
     <PackageReference Include="CSweet.WorkManagement.Contracts" Version="5.13.0" Condition="'$(UseLocalCSweetWorkManagementContracts)' != 'true'" />
     <ProjectReference Include="$(CSweetWorkManagementContractsRepositoryRoot)\src\CSweet.WorkManagement.Contracts\CSweet.WorkManagement.Contracts.csproj" Condition="'$(UseLocalCSweetWorkManagementContracts)' == 'true'" />
-    <PackageReference Include="Microsoft.Agents.AI.Harness" Version="1.28.0" />
+    <PackageReference Include="Microsoft.Agents.AI.Harness" Version="1.29.0" />
     <PackageReference Include="Microsoft.Agents.AI.Tools.Shell" Version="1.28.0-preview.261106.1" />
   </ItemGroup>
   <ItemGroup>
