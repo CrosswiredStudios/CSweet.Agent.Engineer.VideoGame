@@ -20,7 +20,7 @@
   },
   "id": "com.csweet.video-game-engineer",
   "name": "Adrian Silva",
-  "version": "4.8.0",
+  "version": "4.9.0",
   "publisher": {
     "id": "com.csweet",
     "name": "C-Sweet"
@@ -872,6 +872,7 @@
     }
   ],
   "requires": [
+    {"name": "platform.pipeline.read.v1", "scope": "organization", "purpose": "Read healthy development deployments and run status for assigned work.", "modelVisible": false},
     {
       "name": "work.delivery.read.v1",
       "scope": "organization",

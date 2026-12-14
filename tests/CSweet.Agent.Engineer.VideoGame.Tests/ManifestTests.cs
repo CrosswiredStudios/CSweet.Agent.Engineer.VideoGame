@@ -16,7 +16,7 @@ public sealed class ManifestTests
         var agent = new GameEngineerAgent();
 
         Assert.Equal("com.csweet.video-game-engineer", agent.AgentId);
-        Assert.Equal("4.8.0", agent.Version);
+        Assert.Equal("4.9.0", agent.Version);
         Assert.Equal(agent.AgentId, manifest.Id);
         Assert.Equal(agent.Version, manifest.Version);
         Assert.Contains(GameEngineerProfile.PrimaryCapability, manifest.Capabilities);
@@ -62,7 +62,7 @@ public sealed class ManifestTests
             .ToArray();
 
         Assert.Equal(
-            [WorkDeliveryCapabilities.Read, PlatformCapabilities.ArtifactSubmit, PlatformCapabilities.ArtifactCreate, PlatformCapabilities.ArtifactRead, WorkBoardCapabilities.Read, ProjectIntakeCapabilities.Retain, ProjectIntakeCapabilities.Read, ProjectIntakeCapabilities.List, ProjectIntakeCapabilities.Discover, ProjectIntakeCapabilities.Choose, ProjectIntakeCapabilities.Start, ProjectIntakeCapabilities.Manager, "work.calendar.read.v1", "work.calendar.create.v1", "work.calendar.update.v1", "work.calendar.cancel.v1", "work.calendar.schedule.v1",
+            ["platform.pipeline.read.v1", WorkDeliveryCapabilities.Read, PlatformCapabilities.ArtifactSubmit, PlatformCapabilities.ArtifactCreate, PlatformCapabilities.ArtifactRead, WorkBoardCapabilities.Read, ProjectIntakeCapabilities.Retain, ProjectIntakeCapabilities.Read, ProjectIntakeCapabilities.List, ProjectIntakeCapabilities.Discover, ProjectIntakeCapabilities.Choose, ProjectIntakeCapabilities.Start, ProjectIntakeCapabilities.Manager, "work.calendar.read.v1", "work.calendar.create.v1", "work.calendar.update.v1", "work.calendar.cancel.v1", "work.calendar.schedule.v1",
                 PersonalTodoCapabilities.Read,
                 PersonalTodoCapabilities.Add,
                 PersonalTodoCapabilities.Reorder,
