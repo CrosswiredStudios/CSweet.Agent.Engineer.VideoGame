@@ -16,7 +16,7 @@ public sealed class ManifestTests
         var agent = new GameEngineerAgent();
 
         Assert.Equal("com.csweet.video-game-engineer", agent.AgentId);
-        Assert.Equal("4.11.2", agent.Version);
+        Assert.Equal("4.12.0", agent.Version);
         Assert.Equal(agent.AgentId, manifest.Id);
         Assert.Equal(agent.Version, manifest.Version);
         Assert.Contains(GameEngineerProfile.PrimaryCapability, manifest.Capabilities);
@@ -85,6 +85,7 @@ public sealed class ManifestTests
                 CommunicationCapabilities.CoordinationRead,
                 GitWorkspaceCapabilities.Prepare,
                 GitWorkspaceCapabilities.Refresh,
+                GitWorkspaceCapabilities.History,
                 GitWorkspaceCapabilities.Inspect,
                 GitWorkspaceCapabilities.Publish,
                 GitWorkspaceCapabilities.Cleanup,

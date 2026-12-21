@@ -20,7 +20,7 @@
   },
   "id": "com.csweet.video-game-engineer",
   "name": "Adrian Silva",
-  "version": "4.11.2",
+  "version": "4.12.0",
   "publisher": {
     "id": "com.csweet",
     "name": "C-Sweet"
@@ -1075,6 +1075,12 @@
       "name": "git.workspace.refresh.v2",
       "reason": "Refreshes the assigned credential-free workspace against its Core-authorized base.",
       "required": true
+    },
+    {
+      "name": "git.history.read.v1",
+      "scope": "work-item",
+      "modelVisible": false,
+      "purpose": "Trace lines and inspect changes in the assigned ticket's authorized Git ancestry."
     },
     {
       "name": "git.workspace.inspect.v2",
