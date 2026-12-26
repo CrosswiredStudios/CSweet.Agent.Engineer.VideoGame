@@ -3,7 +3,7 @@
   <h1>Adrian Silva</h1>
   <p><strong>Video Game Engineer @ C-Sweet · Turning approved requirements into reviewable, tested software</strong></p>
   <p>
-    First-party C-Sweet protocol-v2 agent · <code>com.csweet.video-game-engineer</code> · v4.14.0
+    First-party C-Sweet protocol-v2 agent · <code>com.csweet.video-game-engineer</code> · v4.15.0
   </p>
   <p><strong>Help build this future.</strong> <a href="https://ko-fi.com/O7F226H4A2">Support C-Sweet's development on Ko-fi.</a></p>
   <p>
@@ -56,8 +56,8 @@ block safely. This parser correction does not waive criteria or authorize histor
 First-party C-Sweet engineering agent that implements approved software requirements while keeping
 changes reviewable, tested, and aligned with the product plan.
 
-The package ID is `com.csweet.video-game-engineer`; this implementation is version `4.14.0`
-and uses C-Sweet manifest protocol v2. See [the 4.14.0 release notes](releases/4.14.0.md).
+The package ID is `com.csweet.video-game-engineer`; this implementation is version `4.15.0`
+and uses C-Sweet manifest protocol v2. See [the 4.15.0 release notes](releases/4.15.0.md).
 
 The Linux development guest supplies Bash, Python 3 and procfs. The isolated launcher in
 `LinuxCommandScope` runs under the existing workspace account and closes child processes
@@ -679,4 +679,4 @@ Use shared SDK guidance for automated builds, last healthy Development versions 
 
 ## Git history in [version 4.12.0](releases/4.12.0.md)
 
-Use `git_blame` to trace assigned lines to their last edit and `git_show` to inspect the commit message, first-parent patch and accessible tickets. Both tools use the read-only `git.history.read.v1` capability in Agent SDK 5.69.0. History provides context only. It grants no approval or write access.
+Use `git_blame` to trace assigned lines to their last edit and `git_show` to inspect the commit message, first-parent patch and accessible tickets. Both tools use the read-only `git.history.read.v1` capability in Agent SDK 5.72.0. History provides context only. It grants no approval or write access.
