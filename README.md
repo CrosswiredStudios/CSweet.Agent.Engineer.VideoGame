@@ -1,3 +1,5 @@
+[Version 4.18.0](releases/4.18.0.md) uses SDK 5.80.0 for shared ticket discussions and recovery within existing permissions.
+
 <div align="center">
   <img src="assets/branding/portrait-v1.jpg" alt="Adrian Silva — Video Game Engineer portrait" width="160" />
   <h1>Adrian Silva</h1>
